@@ -1,4 +1,3 @@
-<img width="730" height="1280" alt="image" src="https://github.com/user-attachments/assets/bf243db7-4b9a-4a68-af76-7de62f6c0908" /><img width="730" height="1280" alt="image" src="https://github.com/user-attachments/assets/0f95ac0d-6edb-4e83-8c51-d1171eb5fc73" />## EXPERIMENT NO. 3 – STAIRCASE WIRING
 
 | **Name:** |R.Kumaravel | **Reg. No.:** |26010407 |
 |---|---|---|---|
